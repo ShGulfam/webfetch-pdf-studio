@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ignou-book-downloader"
+version = "2.0.0"
+description = "Structured eGyanKosh (IGNOU) and multi-site book/directory downloader, organizer, PDF merger, and OCR compressor."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.0",
+    "lxml>=5.0.0",
+    "certifi>=2024.0.0",
+    "urllib3>=2.0.0",
+    "tqdm>=4.66.0",
+    "pypdf>=5.0.0",
+    "reportlab>=4.0.0",
+    "pymupdf>=1.24.0",
+    "pillow>=10.0.0",
+]
+
+[project.scripts]
+ignou-downloader = "ignou_downloader.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

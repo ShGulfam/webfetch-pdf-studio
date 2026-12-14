@@ -1,0 +1,19 @@
+# Python & environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Compiled binaries & build folders (build from source locally or distribute via GitHub Releases)
+build/
+dist/
+*.exe
+*.spec.bak
+
+# Local runtime downloads, library archives & history
+library/
+data/
+output/
+*.log
